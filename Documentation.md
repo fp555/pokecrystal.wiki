@@ -1,4 +1,16 @@
 # What's different from the vanilla Crystal ROM?
+> [!WARNING]
+> Due to the numerous fixes, optimizations and changes I made, **this ROM is <ins>no longer compatible</ins> with vanilla Crystal**.
+>
+> This means that **at best** stuff like Pokémon, items or moves just appear and behave differently, and at worst that the game will crash, glitch or corrupt your save.
+>
+> Unless it's for testing, please avoid:
+> - playing a save from this ROM with vanilla Crystal, or viceversa;
+>   - playing old saves with a newer ROM is also **unsupported** if either version is marked on GitHub as "_Pre-release_";
+> - trading or link battling with a vanilla Gold/Silver/Crystal ROM.
+>
+> Time Capsule with a Red/Blue/Yellow vanilla ROM is **untested**. Expect glitches.
+---
 Lists are in chronological order (oldest change first):
 <details><summary><h2>Bugfixes</h2></summary>
 
@@ -94,6 +106,7 @@ Lists are in chronological order (oldest change first):
 - `SFX_RUN` does not play correctly when a wild Pokémon flees from battle;
 - Wrong grammar for `TWINS` trainer class;
 - Slowpoke's Well stones use the wrong corner tile;
+- There are multiple copies of sine/cosine code scattered around;
 
 </details>
 <details><summary><h2>Changes</h2></summary>
