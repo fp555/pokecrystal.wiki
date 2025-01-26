@@ -1,6 +1,6 @@
-# What's different from the vanilla Crystal ROM?
+# What's different from a retail Crystal ROM?
 > [!WARNING]
-> Due to the numerous fixes, optimizations and changes I made, **this ROM is <ins>no longer compatible</ins> with vanilla Crystal**.
+> Due to the numerous fixes, optimizations and changes I made, **this ROM is <ins>no longer compatible</ins> with standard Crystal**.
 >
 > This means that **at best** stuff like Pokémon, items or moves just appear and behave differently, and at worst that the game will crash, glitch or corrupt your save.
 >
@@ -11,8 +11,11 @@
 >
 > Time Capsule with a Red/Blue/Yellow vanilla ROM is **untested**. Expect glitches.
 ---
-Lists are in chronological order (oldest change first):
-<details><summary><h2>Bugfixes</h2></summary>
+<details><summary>
+<h2>Bugfixes</h2>
+
+These are known bugs and glitches in the original game, things that clearly do not work as intended, or that only work in most circumstances but fail or crash in some corner cases:
+</summary>
 
 - Perish Song and Spikes can leave a Pokémon with 0 HP and not faint;
 - Berserk Gene's confusion lasts for 256 turns or the previous Pokémon's confusion count;
@@ -95,52 +98,46 @@ Lists are in chronological order (oldest change first):
 - `ClearWRAM` only clears bank 1;
 - `BattleAnimCmd_ClearObjs` only clears the first 6 objects;
 - Options menu fails to clear joypad state on initialization;
-- Pic banks are offset by `PICS_FIX`;
-- `PokemonPicPointers` and `UnownPicPointers` are enforced to start at the same address;
-- Footprints are stored split into top and bottom half;
-- Music tracks with IDs `$64` and `$80` have special behavior;
-- `GetForestTreeFrames` is hilariously inefficient;
-- The overworld scripting engine assumes no more than 127 banks;
-- Pokédex entry banks are derived from their species IDs;
 - Tackle is missing part of its attack animation;
 - `SFX_RUN` does not play correctly when a wild Pokémon flees from battle;
 - Wrong grammar for `TWINS` trainer class;
 - Slowpoke's Well stones use the wrong corner tile;
-- There are multiple copies of sine/cosine code scattered around;
 
 </details>
-<details><summary><h2>Changes</h2></summary>
+<details><summary>
+<h2>Gameplay changes</h2>
 
-- Expanded tilesets from 192 to 255 tiles;
+These are gameplay aspects that worked correctly but I altered based on personal preferences:
+</summary>
+
 - Clock reset function is triggered with `DOWN + B + SELECT` at the title screen;
 - Removed password requirement for clock reset function;
 - The animation of the healing machine is faster;
 - A Pokémon is shiny if **all** its DVs are 14 or better;
 - Shiny Pokémon are 1/4096 chance;
 - Red Gyrados DVs are `EEEE`;
-- Overworld tiles are animated while textboxes are open;
 - Steel-type and Poison-type Pokémon cannot be poisoned;
 - Fire-type Pokémon cannot be burned;
 - Ice-type Pokémon cannot be frozen;
 - The in-battle warning noise for low health now stops after 4 beeps;
 - Pokémon received from the Time Capsule always have a Gold Berry;
-- Improved the outdoor sprite system;
-- Improved the event initialization system;
-- Removed the redundant japanese move grammar table;
 - Removed the 25% failure chance for AI status moves;
 - Removed the gym badge boosts;
-- Simplified the command queue system;
-- The saving process is significantly faster;
 - Each move is marked as physical, special, or status, regardless of type (Gen4+ Physical/Special split);
 - The Lottery Corner generates a new Lucky Number daily instead of weekly;
 - Level 100 Pokémon no longer steal experience in battle (even with Exp. Share), but they can still gain Stat. Exp;
 - Mom saves money by default without asking (you can still ask her to stop saving money);
-
+- The Guide Gent tutorial automatically starts when arriving in Cherrygrove City for the first time;
 </details>
-<details><summary><h2>New features</h2></summary>
+<details><summary>
+<h2>New features</h2>
+
+These are gameplay aspects that are either implemented from scratch or just enabled from code/data that was already in the base game:
+</summary>
 
 - Added new `INSTANT` text scrolling speed in game options;
 - After beating the Elite 4 for the first time, a nurse in the Goldenrod Pokémon Center will give you a **GS Ball**;
+- Overworld tiles are animated while textboxes are open;
 - Holding `B` on Cycling Road stops riding downhill;
 - Added a third trainer card page for Kanto badges;
 - Applied a color palette to badges on the trainer card;
@@ -149,5 +146,29 @@ Lists are in chronological order (oldest change first):
 - Print loss text when you lose a trainer battle (if a trainer has it defined);
 - Some overworld events now splash a Pokédex entry;
 - Color party menu icons by species and by shininess;
+- New battle transition for Rocket trainers;
+- Added a X SPCL.DEF item to boost special defense;
+</details>
+<details><summary>
+<h2>Other changes</h2>
 
+These are mainly related to code quality and optimization of internal routines:
+</summary>
+
+- Removed lots and lots of unreferenced/dead code and unused/dummy data;
+- Expanded tilesets from 192 to 255 tiles;
+- Pic banks are no longer offset by `PICS_FIX`;
+- `PokemonPicPointers` and `UnownPicPointers` are no longer enforced to start at the same address;
+- Footprints are no longer stored split into top and bottom half;
+- No more special behavior for music tracks with IDs `$64` and `$80`;
+- `GetForestTreeFrames` is way more efficient;
+- The overworld scripting engine no longer assumes less than 128 banks;
+- Pokédex entry banks are no longer derived from their species IDs;
+- Improved the outdoor sprite system;
+- Improved the event initialization system;
+- Removed the redundant japanese move grammar table;
+- Simplified the command queue system;
+- The saving process is significantly faster;
+- Removed multiple copies of sine/cosine code scattered around;
+- Improved the trainer rematch system
 </details>
