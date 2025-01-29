@@ -11,6 +11,8 @@
 >
 > Time Capsule with a Red/Blue/Yellow vanilla ROM is **untested**. Expect glitches.
 ---
+**The following list always applies to the [latest release](https://github.com/fp555/pokecrystal/releases/latest)!**
+
 <details><summary>
 <h2>Bugfixes</h2>
 
@@ -129,7 +131,7 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - Level 100 Pokémon no longer steal experience in battle (even with Exp. Share), but they can still gain Stat. Exp;
 - Mom saves money by default without asking (you can still ask her to stop saving money);
 - The Guide Gent tutorial automatically starts when arriving in Cherrygrove City for the first time;
-- Altered the evolution methods of certain Pokémon;
+- [Altered the evolution methods of certain Pokémon](https://github.com/fp555/pokecrystal/wiki/Pok%C3%A9mon-changes#evolutions);
 - No Pokémon evolves by trade anymore;
 </details>
 <details><summary>
