@@ -102,7 +102,8 @@ These are known bugs and glitches in the original game, things that clearly do n
 - `SFX_RUN` does not play correctly when a wild Pokémon flees from battle;
 - Wrong grammar for `TWINS` trainer class;
 - Slowpoke's Well stones use the wrong corner tile;
-
+- Fixed missing pixel in Beauty's overworld sprite;
+- Fixed Link Receptionist's overworld sprite;
 </details>
 <details><summary>
 <h2>Gameplay changes</h2>
@@ -128,6 +129,8 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - Level 100 Pokémon no longer steal experience in battle (even with Exp. Share), but they can still gain Stat. Exp;
 - Mom saves money by default without asking (you can still ask her to stop saving money);
 - The Guide Gent tutorial automatically starts when arriving in Cherrygrove City for the first time;
+- Altered the evolution methods of certain Pokémon;
+- No Pokémon evolves by trade anymore;
 </details>
 <details><summary>
 <h2>New features</h2>
@@ -147,7 +150,9 @@ These are gameplay aspects that are either implemented from scratch or just enab
 - Some overworld events now splash a Pokédex entry;
 - Color party menu icons by species and by shininess;
 - New battle transition for Rocket trainers;
+- Rematchable trainers now automatically offer their phone number after defeating them;
 - Added a X SPCL.DEF item to boost special defense;
+- Added holding an item as an evolution method;
 </details>
 <details><summary>
 <h2>Other changes</h2>
@@ -170,5 +175,4 @@ These are mainly related to code quality and optimization of internal routines:
 - Simplified the command queue system;
 - The saving process is significantly faster;
 - Removed multiple copies of sine/cosine code scattered around;
-- Improved the trainer rematch system
 </details>
