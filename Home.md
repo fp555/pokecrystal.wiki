@@ -117,8 +117,8 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - Removed password requirement for clock reset function;
 - The animation of the healing machine is faster;
 - A Pokémon is shiny if **all** its DVs are 14 or better;
-- Shiny Pokémon are 1/4096 chance;
-- Red Gyrados DVs are `EEEE`;
+  - Shiny Pokémon are therefore 1/4096 chance;
+  - Red Gyrados DVs are now `EEEE` (all 14s);
 - Steel-type and Poison-type Pokémon cannot be poisoned;
 - Fire-type Pokémon cannot be burned;
 - Ice-type Pokémon cannot be frozen;
@@ -132,7 +132,7 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - Mom saves money by default without asking (you can still ask her to stop saving money);
 - The Guide Gent tutorial automatically starts when arriving in Cherrygrove City for the first time;
 - [Altered the evolution methods of certain Pokémon](https://github.com/fp555/pokecrystal/wiki/Pok%C3%A9mon-changes#evolutions);
-- No Pokémon evolves by trade anymore;
+  - No Pokémon evolves by trade anymore;
 </details>
 <details><summary>
 <h2>New features</h2>
