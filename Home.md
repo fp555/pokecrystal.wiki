@@ -11,7 +11,7 @@
 >
 > Time Capsule with a Red/Blue/Yellow vanilla ROM is **untested**. Expect glitches.
 ---
-**The following list always applies to the [latest release](https://github.com/fp555/pokecrystal/releases/latest)!**
+**The following list applies to the [v0.1.11](https://github.com/fp555/pokecrystal/releases/tag/v0.1.11) release!**
 
 <details><summary>
 <h2>Bugfixes</h2>
