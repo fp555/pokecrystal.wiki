@@ -104,8 +104,8 @@ These are known bugs and glitches in the original game, things that clearly do n
 - `SFX_RUN` does not play correctly when a wild Pokémon flees from battle;
 - Wrong grammar for `TWINS` trainer class;
 - Slowpoke's Well stones use the wrong corner tile;
-- Fixed missing pixel in Beauty's overworld sprite;
-- Fixed Link Receptionist's overworld sprite;
+- Missing pixel in Beauty's overworld sprite;
+- Messed up Link Receptionist's overworld sprite;
 </details>
 <details><summary>
 <h2>Gameplay changes</h2>
@@ -133,6 +133,18 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - The Guide Gent tutorial automatically starts when arriving in Cherrygrove City for the first time;
 - [Altered the evolution methods of certain Pokémon](https://github.com/fp555/pokecrystal/wiki/Pok%C3%A9mon-changes#evolutions);
   - No Pokémon evolves by trade anymore;
+- Berries have their Gen 3+ names;
+- Revamped all random encounters and swarms;
+  - Pokémon levels are randomized and can be up to +2 levels from base;
+  - Removed a lot of "illegal" wild Pokémon (evolved forms at a lower level than their natural evolution);
+  - Swarming Pokémon now have 100% encounter rate;
+- Completely revamp the Curse move;
+  - Curse is now a Ghost-type move that only has the Ghost-type effect;
+  - Gastly, Haunter, Gengar and Murkrow learn it by levelup, while Misdreavous has it as an egg move;
+  - TM03 is now Bulk Up, a new Fighting-type status move that has the old non-Ghost Curse effect (ATK and DEF +1 stage, SPEED -1 stage);
+  - Removed TM03 compatibility from almost all Pokémon;
+  - Hidden Power is now the only ???-type move;
+- Moved some information from the blue stats page to the pink page;
 </details>
 <details><summary>
 <h2>New features</h2>
@@ -155,6 +167,8 @@ These are gameplay aspects that are either implemented from scratch or just enab
 - Rematchable trainers now automatically offer their phone number after defeating them;
 - Added a X SPCL.DEF item to boost special defense;
 - Added holding an item as an evolution method;
+- Added unique party menu icons for each Pokémon, colored according to species and shininess;
+- TMs and HMs now show their move name when receiving or buying;
 </details>
 <details><summary>
 <h2>Other changes</h2>
@@ -177,4 +191,9 @@ These are mainly related to code quality and optimization of internal routines:
 - Simplified the command queue system;
 - The saving process is significantly faster;
 - Removed multiple copies of sine/cosine code scattered around;
+- Tiles can have different attributes in different blocks;
+  - Maps are no longer compatible with *Polished Map*, *Polished Map++* must be used;
+- Simplified the Dragon Fang event;
+- Refactored the trainer type system;
+- Improved the enemy trainer AI;
 </details>
