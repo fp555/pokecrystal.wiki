@@ -111,7 +111,8 @@
 ## Gameplay changes
 These are gameplay aspects that worked correctly but I altered based on personal preferences.
 
-- [List of Pokémon-related changes](https://github.com/fp555/pokecrystal/wiki/Pok%C3%A9mon-changes#evolutions)
+- [List of Pokémon-related changes](https://github.com/fp555/pokecrystal/wiki/Pok%C3%A9mon-changes)
+- [List of moves-related changes](https://github.com/fp555/pokecrystal/wiki/Moves-changes)
 <details><summary>Other gameplay changes:</summary>
 
 - Clock reset function is triggered with `DOWN + B + SELECT` at the title screen;
@@ -135,15 +136,9 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - No Pokémon evolves by trade anymore;
 - Berries have their Gen 3+ names;
 - Revamped all random encounters and swarms;
-  - Pokémon levels are randomized and can be up to +2 levels from base;
+  - Pokémon levels are randomized and can be up to +2 levels from base, both on water and in grass;
   - Removed a lot of "illegal" wild Pokémon (evolved forms at a lower level than their natural evolution);
   - Swarming Pokémon now have 100% encounter rate;
-- Completely revamp the Curse move;
-  - Curse is now a Ghost-type move that only has the Ghost-type effect;
-  - Gastly, Haunter, Gengar and Murkrow learn it by levelup, while Misdreavous has it as an egg move;
-  - TM03 is now Bulk Up, a new Fighting-type status move that has the old non-Ghost Curse effect (ATK and DEF +1 stage, SPEED -1 stage);
-  - Removed TM03 compatibility from almost all Pokémon;
-  - Hidden Power is now the only ???-type move;
 - Moved some information from the blue stats page to the pink page;
 </details>
 
@@ -193,5 +188,5 @@ These are gameplay aspects that worked correctly but I altered based on personal
   - Maps are no longer compatible with *Polished Map*, *Polished Map++* must be used;
 - Simplified the Dragon Fang event;
 - Refactored the trainer type system;
-- Improved the enemy trainer AI;
+- Tweaked the enemy trainer AI;
 </details>
