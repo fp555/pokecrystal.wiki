@@ -14,3 +14,6 @@ Slowking | Trade Slowpoke + King's Rock (hold) | Level 40\* Slowpoke + King's Ro
 Steelix | Trade Onix + Metal Coat (hold) | Level 42 Onix + Metal Coat (hold)
 
 \*: Slowpoke will try to evolve into Slowbro from level 37
+
+# Wild data
+@TODO
