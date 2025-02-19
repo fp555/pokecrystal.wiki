@@ -11,12 +11,12 @@
 >
 > Time Capsule with a Red/Blue/Yellow vanilla ROM is **untested**. Expect glitches.
 ---
-**The following list applies to the [v0.1.11](https://github.com/fp555/pokecrystal/releases/tag/v0.1.11) release!**
+**The following list applies to the [v0.12](https://github.com/fp555/pokecrystal/releases/tag/v0.12) release!**
 
-<details><summary>
-<h2>Bugfixes</h2>
+## Bugfixes
 
-These are known bugs and glitches in the original game, things that clearly do not work as intended, or that only work in most circumstances but fail or crash in some corner cases:
+<details>
+<summary>These are known bugs and glitches in the original game, things that clearly do not work as intended, or that only work in most circumstances but fail or crash in some corner cases:
 </summary>
 
 - Perish Song and Spikes can leave a Pokémon with 0 HP and not faint;
@@ -107,11 +107,12 @@ These are known bugs and glitches in the original game, things that clearly do n
 - Missing pixel in Beauty's overworld sprite;
 - Messed up Link Receptionist's overworld sprite;
 </details>
-<details><summary>
-<h2>Gameplay changes</h2>
 
-These are gameplay aspects that worked correctly but I altered based on personal preferences:
-</summary>
+## Gameplay changes
+These are gameplay aspects that worked correctly but I altered based on personal preferences.
+
+- [List of Pokémon-related changes](https://github.com/fp555/pokecrystal/wiki/Pok%C3%A9mon-changes#evolutions)
+<details><summary>Other gameplay changes:</summary>
 
 - Clock reset function is triggered with `DOWN + B + SELECT` at the title screen;
 - Removed password requirement for clock reset function;
@@ -131,8 +132,7 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - Level 100 Pokémon no longer steal experience in battle (even with Exp. Share), but they can still gain Stat. Exp;
 - Mom saves money by default without asking (you can still ask her to stop saving money);
 - The Guide Gent tutorial automatically starts when arriving in Cherrygrove City for the first time;
-- [Altered the evolution methods of certain Pokémon](https://github.com/fp555/pokecrystal/wiki/Pok%C3%A9mon-changes#evolutions);
-  - No Pokémon evolves by trade anymore;
+- No Pokémon evolves by trade anymore;
 - Berries have their Gen 3+ names;
 - Revamped all random encounters and swarms;
   - Pokémon levels are randomized and can be up to +2 levels from base;
@@ -146,11 +146,10 @@ These are gameplay aspects that worked correctly but I altered based on personal
   - Hidden Power is now the only ???-type move;
 - Moved some information from the blue stats page to the pink page;
 </details>
-<details><summary>
-<h2>New features</h2>
 
-These are gameplay aspects that are either implemented from scratch or just enabled from code/data that was already in the base game:
-</summary>
+## New features
+<details>
+<summary>These are gameplay aspects that are either implemented from scratch or just enabled from code/data that was already in the base game:</summary>
 
 - Added new `INSTANT` text scrolling speed in game options;
 - After beating the Elite 4 for the first time, a nurse in the Goldenrod Pokémon Center will give you a **GS Ball**;
@@ -170,11 +169,10 @@ These are gameplay aspects that are either implemented from scratch or just enab
 - Added unique party menu icons for each Pokémon, colored according to species and shininess;
 - TMs and HMs now show their move name when receiving or buying;
 </details>
-<details><summary>
-<h2>Other changes</h2>
 
-These are mainly related to code quality and optimization of internal routines:
-</summary>
+## Other changes
+<details>
+<summary>These are mainly related to code quality and optimization of internal routines:</summary>
 
 - Removed lots and lots of unreferenced/dead code and unused/dummy data;
 - Expanded tilesets from 192 to 255 tiles;
