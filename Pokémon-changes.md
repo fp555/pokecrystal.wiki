@@ -1,5 +1,7 @@
-# Evolutions
+> [!NOTE]
+> Page updated to the [v0.13.1](https://github.com/fp555/pokecrystal/releases/tag/v0.13.1) release
 
+# Evolutions
 Pokémon | Old | New
 --- | :---: | :---:
 Alakazam | Trade Kadabra | Level 40 Kadabra + Twistedspoon (hold)
