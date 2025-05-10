@@ -11,7 +11,7 @@
 >
 > Time Capsule with a Red/Blue/Yellow vanilla ROM is **untested**. Expect glitches.
 ---
-**The following list applies to the [v0.12](https://github.com/fp555/pokecrystal/releases/tag/v0.12) release!**
+**The following list applies to the [v0.13.1](https://github.com/fp555/pokecrystal/releases/tag/v0.13.1) release!**
 
 ## Bugfixes
 
@@ -139,7 +139,10 @@ These are gameplay aspects that worked correctly but I altered based on personal
   - Pokémon levels are randomized and can be up to +2 levels from base, both on water and in grass;
   - Removed a lot of "illegal" wild Pokémon (evolved forms at a lower level than their natural evolution);
   - Swarming Pokémon now have 100% encounter rate;
-- Moved some information from the blue stats page to the pink page;
+- Revamped the Pokémon summary pages;
+  - OT name and ID n. are moved from the blue page to the pink page;
+  - The blue page now shows Stat Exp. for all stats;
+  - The blue page now shows the Pokémon's Nature (PLACEHOLDER, not yet impemented);
 </details>
 
 ## New features
@@ -170,6 +173,7 @@ These are gameplay aspects that worked correctly but I altered based on personal
 <summary>These are mainly related to code quality and optimization of internal routines:</summary>
 
 - Removed lots and lots of unreferenced/dead code and unused/dummy data;
+- Various micro-optimizations for lots and lots of internal game routines;
 - Expanded tilesets from 192 to 255 tiles;
 - Pic banks are no longer offset by `PICS_FIX`;
 - `PokemonPicPointers` and `UnownPicPointers` are no longer enforced to start at the same address;
@@ -189,4 +193,6 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - Simplified the Dragon Fang event;
 - Refactored the trainer type system;
 - Tweaked the enemy trainer AI;
+- Removed copies of `ClearBox` and `FillBoxWithByte`;
+- Simplified `Script_random`;
 </details>
