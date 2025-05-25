@@ -144,6 +144,7 @@ These are gameplay aspects that worked correctly but I altered based on personal
   - OT name and ID n. are moved from the blue page to the pink page;
   - The blue page now shows Stat Exp. for all stats;
   - The blue page now shows the Pokémon's Nature (PLACEHOLDER, not yet impemented);
+- Updated almost all move descriptions;
 </details>
 
 ## New features
@@ -167,6 +168,9 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - Added holding an item as an evolution method;
 - Added unique party menu icons for each Pokémon, colored according to species and shininess;
 - TMs and HMs now show their move name when receiving or buying;
+- New sprites for Jynx (front/back, normal/shiny), Beauty, Medium, Sage and SwimmerF;
+- Added `%` character to the ingame font;
+- Restored japanese version of the Sonicboom animation;
 </details>
 
 ## Other changes
@@ -174,7 +178,7 @@ These are gameplay aspects that worked correctly but I altered based on personal
 <summary>These are mainly related to code quality and optimization of internal routines:</summary>
 
 - Removed lots and lots of unreferenced/dead code and unused/dummy data;
-- Various micro-optimizations for lots and lots of internal game routines;
+- Various micro-optimizations for many internal game routines;
 - Expanded tilesets from 192 to 255 tiles;
 - Pic banks are no longer offset by `PICS_FIX`;
 - `PokemonPicPointers` and `UnownPicPointers` are no longer enforced to start at the same address;
@@ -196,4 +200,5 @@ These are gameplay aspects that worked correctly but I altered based on personal
 - Tweaked the enemy trainer AI;
 - Removed copies of `ClearBox` and `FillBoxWithByte`;
 - Simplified `Script_random`;
+- Removed some DMG/SGB-only code (leftovers from Gold/Silver);
 </details>
