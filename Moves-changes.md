@@ -1,5 +1,5 @@
 > [!NOTE]
-> Page updated to the [v0.14](https://github.com/fp555/pokecrystal/releases/tag/v0.14) release
+> Page updated to the [v0.15](https://github.com/fp555/pokecrystal/releases/tag/v0.15) release
 
 ### Absorb
 - BP raised to 40
@@ -112,6 +112,7 @@
   - **removed:** Kangaskhan, Miltank, Nidoking, Nidoqueen, Rhydon, Rhyhorn
 
 ### Hidden Power
+- BP raised to fixed 60;
 - Changed type to ???
 
 ### Hyper Fang
