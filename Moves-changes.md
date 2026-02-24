@@ -1,5 +1,5 @@
 > [!NOTE]
-> Page updated to the [v0.15.1](https://github.com/fp555/pokecrystal/releases/tag/v0.15.1) release
+> Page updated to the [v0.16](https://github.com/fp555/pokecrystal/releases/tag/v0.16) release
 
 ### Absorb
 - BP raised to 40
@@ -44,7 +44,7 @@
 - Chance of lowering SP.DEF raised to 30%
 
 ### Curse
-- Changed type to Ghost
+- Type changed to Ghost
 - **Removed** alternate effect for non-Ghost type users
 - **Removed** from TM03
 - Compatibility: Gastly, Haunter, Gengar (levelup), Misdreavous (breeding)
@@ -113,7 +113,7 @@
 
 ### Hidden Power
 - BP raised to fixed 60;
-- Changed type to ???
+- Type changed to ???
 
 ### Hyper Fang
 - BP reduced to 70
@@ -139,7 +139,7 @@
 - BP raised to 20
 
 ### Psybeam
-- Confusion chanced raised to 30%
+- Confusion chance raised to 30%
 
 ### Psychic
 - Chance of lowering SP.DEF raised to 30%
@@ -217,7 +217,8 @@
 
 # New moves
 ### Bulk Up
-- Status/Fighting, 10 PP, 100 Acc. Attack & Defense +1 stage, Speed -1 stage.
+- Status/Fighting, 10 PP, --- accuracy
+  - Effect: Attack & Defense +1 stage, Speed -1 stage.
 - Replaces Curse for TM03
 - Learnsets: Poliwrath L43, Machop L43, Machoke L52, Machamp L52, Slowpoke L1, Slowbro L1, Slowking L1
 - Compatibility (TM03): Blastoise, Cubone, Dragonite, Electabuzz, Feraligatr, Granbull, Heracross, Hitmonchan, Hitmonlee, Hitmontop, Igglybuff, Jigglypuff, Kangaskhan, Larvitar, Machamp, Machoke, Machop, Mankey, Marowak, Mew, Mewtwo, Nidoking, Nidoqueen, Pinsir, Poliwrath, Primeape, Pupitar, Rhydon, Slowbro, Slowking, Slowpoke, Snorlax, Snubbull, Tauros, Tyranitar, Tyrogue, Ursaring, Wigglytuff
