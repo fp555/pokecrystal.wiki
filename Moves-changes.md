@@ -1,5 +1,5 @@
 > [!NOTE]
-> Page updated to the [v0.16](https://github.com/fp555/pokecrystal/releases/tag/v0.16) release
+> Page updated to the [v0.16.1](https://github.com/fp555/pokecrystal/releases/tag/v0.16.1) release
 
 ### Absorb
 - BP raised to 40
