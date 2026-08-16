@@ -1,11 +1,14 @@
 > [!NOTE]
-> Page updated to the [v0.16.2](https://github.com/fp555/pokecrystal/releases/tag/v0.16.2) release
+> Page updated to the [v0.16.3](https://github.com/fp555/pokecrystal/releases/tag/v0.16.3) release
 
 ### Absorb
 - BP raised to 40
 
 ### Acid
 - Chance of lowering DEF raised to 30%
+
+### Attract
+- Compatibility: **removed** Staryu, Starmie
 
 ### Aurora Beam
 - Chance of lowering ATK raised to 30%
@@ -112,7 +115,7 @@
   - **removed:** Kangaskhan, Miltank, Nidoking, Nidoqueen, Rhydon, Rhyhorn
 
 ### Hidden Power
-- BP raised to fixed 60;
+- BP raised to fixed 60
 - Type changed to ???
 
 ### Hyper Fang
@@ -127,6 +130,9 @@
 - BP raised to 70
 - PP raised to 15
 - Accuracy reduced to 95%
+
+### Metronome
+**Mirror Move** and **Transform** cannot be selected
 
 ### Nightmare
 - Compatibility: **removed** Aipom

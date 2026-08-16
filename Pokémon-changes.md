@@ -1,5 +1,5 @@
 > [!NOTE]
-> Page updated to the [v0.16.2](https://github.com/fp555/pokecrystal/releases/tag/v0.16.2) release
+> Page updated to the [v0.16.3](https://github.com/fp555/pokecrystal/releases/tag/v0.16.3) release
 
 # Evolutions methods
 Pokémon | Old | New
